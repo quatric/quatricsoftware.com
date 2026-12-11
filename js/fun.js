@@ -410,4 +410,22 @@
       partyOn ? disableParty() : enableParty();
     }
   });
+
+  /* About-section vote: thumbs up spins a popup, thumbs down explodes and sends you back */
+  $$('[data-vote]').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault();
+    const up = a.dataset.vote === 'up';
+    const pop = document.createElement('div');
+    pop.className = 'vote-pop ' + (up ? 'up' : 'down');
+    pop.setAttribute('role', 'alertdialog');
+    pop.innerHTML = '<div></div>';
+    pop.firstChild.textContent = up ? "I'm having too much fun with Claude!" : 'No soup for you';
+    document.body.append(pop);
+    if (up) return pop.addEventListener('click', () => pop.remove());
+    const boom = document.createElement('div');
+    boom.className = 'vote-boom';
+    boom.textContent = '💥';
+    document.body.append(boom);
+    setTimeout(() => history.length > 1 ? history.back() : location.assign(document.referrer || '/'), 1800);
+  }));
 })();

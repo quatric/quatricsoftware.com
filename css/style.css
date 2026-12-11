@@ -1167,3 +1167,11 @@ footer p { margin: 0; }
   .reveal { opacity: 1; transform: none; }
   .l-t.fallen { opacity: 0; }
 }
+
+.vote a { text-decoration: none; font-size: 1.3em; }
+.vote-pop { position: fixed; inset: 0; z-index: 9999; display: grid; place-items: center; background: rgba(0,0,0,.55); }
+.vote-pop div { background: var(--bg); color: inherit; padding: 2rem 2.5rem; border-radius: 1rem; font-size: 1.6rem; font-weight: 700; text-align: center; }
+.vote-pop.up div { animation: vote-spin 1.2s ease-in-out 2; }
+@keyframes vote-spin { to { transform: rotate(360deg); } }
+.vote-boom { position: fixed; left: 50%; top: 50%; font-size: 12rem; z-index: 10000; pointer-events: none; transform: translate(-50%,-50%); animation: vote-boom 1s ease-out forwards; }
+@keyframes vote-boom { from { transform: translate(-50%,-50%) scale(.2); opacity: 1; } to { transform: translate(-50%,-50%) scale(3); opacity: 0; } }
