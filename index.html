@@ -25,7 +25,7 @@
 <meta name="twitter:image" content="https://quatricsoftware.com/img/quatric.png">
 <link rel="preload" href="/css/RodinNTLGPro-B-Extended.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
-<link rel="stylesheet" href="/css/style.css?v=vote2">
+<link rel="stylesheet" href="/css/style.css?v=patches25">
 <script>try{var t=localStorage.getItem('quatric-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch(e){}</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
@@ -900,10 +900,7 @@
 
     <div class="toolbar">
       <div class="tabs" id="patchTabs" role="group" aria-label="Filter Wii patches">
-        <button type="button" class="tab-btn" data-feat="all" aria-pressed="true">All <span>42</span></button>
-        <button type="button" class="tab-btn" data-feat="working" aria-pressed="false">Working</button>
-        <button type="button" class="tab-btn" data-feat="untested" aria-pressed="false">Not tested</button>
-        <button type="button" class="tab-btn" data-feat="broken" aria-pressed="false">Not working</button>
+        <button type="button" class="tab-btn" data-feat="all" aria-pressed="true">All <span>25</span></button>
         <button type="button" class="tab-btn" data-feat="gamecube" aria-pressed="false">GameCube</button>
         <button type="button" class="tab-btn" data-feat="classic" aria-pressed="false">Classic Controller</button>
         <button type="button" class="tab-btn" data-feat="bongos" aria-pressed="false">DK Bongos</button>
@@ -912,8 +909,8 @@
       </div>
       <div class="filter-inputs">
         <label class="skip" for="patchSearch">Search Wii patches</label>
-        <input class="search-input" id="patchSearch" type="search" placeholder="Search 42 games...">
-        <span class="count-note" id="patchCount">42 of 42</span>
+        <input class="search-input" id="patchSearch" type="search" placeholder="Search 25 games...">
+        <span class="count-note" id="patchCount">25 of 25</span>
       </div>
     </div>
 
@@ -923,262 +920,134 @@
           <tr>
             <th scope="col">Game</th>
             <th scope="col">Support</th>
-            <th scope="col">Status</th>
             <th scope="col">Source</th>
           </tr>
         </thead>
         <tbody>
-          <tr class="patch-row" data-feats="working|translation|gamecube|classic" data-search="and-kensaku english translation, with a patcher for wbfs and iso images. gamecube and classic controller support. release complete.  translation gamecube classic controller working">
+          <tr class="patch-row" data-feats="translation|gamecube|classic" data-search="and-kensaku english translation, with a patcher for wbfs and iso images. gamecube and classic controller support. release complete.  translation gamecube classic controller">
             <td><div class="game-cell"><img class="patch-icon" src="/img/and-kensaku-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/And-Kensaku-English" rel="noopener">And-Kensaku</a></div></div></td>
             <td><div class="badge-list"><span class="feat-badge">Translation</span><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span></div></td>
-            <td><span class="status-badge status-working">Working</span></td>
             <td><a class="item-link" href="https://github.com/Wii-Patches/And-Kensaku-English" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
           </tr>
-          <tr class="patch-row" data-feats="working|gamecube|sdhc|sdhc" data-search="animal crossing: city folk sdhc card, gamecube controller and forecast channel support.  gamecube sdhc forecast channel working">
+          <tr class="patch-row" data-feats="gamecube|sdhc|sdhc" data-search="animal crossing: city folk sdhc card, gamecube controller and forecast channel support.  gamecube sdhc forecast channel">
             <td><div class="game-cell"><img class="patch-icon" src="/img/accf-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/ACCF-Patch/releases/latest/" rel="noopener">Animal Crossing: City Folk</a></div></div></td>
             <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">SDHC</span><span class="feat-badge">Forecast Channel</span></div></td>
-            <td><span class="status-badge status-working">Working</span></td>
             <td><a class="item-link" href="https://github.com/Wii-Patches/ACCF-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
           </tr>
-          <tr class="patch-row" data-feats="working|gamecube|classic" data-search="cars classic controller and gamecube controller support for all three wii games. covers cars, mater-national championship, and race-o-rama gamecube classic working">
+          <tr class="patch-row" data-feats="gamecube|classic" data-search="cars classic controller and gamecube controller support for all three wii games. covers cars, mater-national championship, and race-o-rama gamecube classic">
             <td><div class="game-cell"><img class="patch-icon" src="/img/cars-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Cars-Patch/releases/latest/" rel="noopener">Cars</a><span class="scope-note">Covers Cars, Mater-National Championship, and Race-O-Rama</span></div></div></td>
             <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span></div></td>
-            <td><span class="status-badge status-working">Working</span></td>
             <td><a class="item-link" href="https://github.com/Wii-Patches/Cars-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
           </tr>
-          <tr class="patch-row" data-feats="untested|gamecube|classic" data-search="chibi-robo! classic controller and gamecube controller support.  gamecube classic not tested yet">
-            <td><div class="game-cell"><img class="patch-icon" src="/img/chibi-robo-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Chibi-Robo-Patch/releases/latest/" rel="noopener">Chibi-Robo!</a></div></div></td>
-            <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span></div></td>
-            <td><span class="status-badge status-untested">Not Tested Yet</span></td>
-            <td><a class="item-link" href="https://github.com/Wii-Patches/Chibi-Robo-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
-          </tr>
-          <tr class="patch-row" data-feats="working|gamecube|classic|bongos" data-search="donkey kong barrel blast classic controller, gamecube controller and dk bongos support.  gamecube classic dk bongos working">
+          <tr class="patch-row" data-feats="gamecube|classic|bongos" data-search="donkey kong barrel blast classic controller, gamecube controller and dk bongos support.  gamecube classic dk bongos">
             <td><div class="game-cell"><img class="patch-icon" src="/img/barrel-blast-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Barrel-Blast-Patch/releases/latest/" rel="noopener">Donkey Kong Barrel Blast</a></div></div></td>
             <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span><span class="feat-badge">DK Bongos</span></div></td>
-            <td><span class="status-badge status-working">Working</span></td>
             <td><a class="item-link" href="https://github.com/Wii-Patches/Barrel-Blast-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
           </tr>
-          <tr class="patch-row" data-feats="working|gamecube|classic" data-search="donkey kong country returns gamecube controller and classic controller support.  gamecube classic working">
+          <tr class="patch-row" data-feats="gamecube|classic" data-search="donkey kong country returns gamecube controller and classic controller support.  gamecube classic">
             <td><div class="game-cell"><img class="patch-icon" src="/img/country-returns-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Country-Returns-Patch/releases/latest/" rel="noopener">Donkey Kong Country Returns</a></div></div></td>
             <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span></div></td>
-            <td><span class="status-badge status-working">Working</span></td>
             <td><a class="item-link" href="https://github.com/Wii-Patches/Country-Returns-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
           </tr>
-          <tr class="patch-row" data-feats="working|gamecube|classic|bongos" data-search="donkey kong jungle beat classic controller, gamecube controller and dk bongos support.  gamecube classic dk bongos working">
+          <tr class="patch-row" data-feats="gamecube|classic|bongos" data-search="donkey kong jungle beat classic controller, gamecube controller and dk bongos support.  gamecube classic dk bongos">
             <td><div class="game-cell"><img class="patch-icon" src="/img/jungle-beat-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Jungle-Beat-Patch/releases/latest/" rel="noopener">Donkey Kong Jungle Beat</a></div></div></td>
             <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span><span class="feat-badge">DK Bongos</span></div></td>
-            <td><span class="status-badge status-working">Working</span></td>
             <td><a class="item-link" href="https://github.com/Wii-Patches/Jungle-Beat-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
           </tr>
-          <tr class="patch-row" data-feats="untested|gamecube|classic|sdhc|sdhc" data-search="endless ocean classic controller, gamecube controller and sdhc support for endless ocean and blue world. covers endless ocean and blue world gamecube classic sdhc forecast channel not tested yet">
-            <td><div class="game-cell"><img class="patch-icon" src="/img/endless-ocean-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Endless-Ocean-Patch/releases/latest/" rel="noopener">Endless Ocean</a><span class="scope-note">Covers Endless Ocean and Blue World</span></div></div></td>
-            <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span><span class="feat-badge">SDHC</span><span class="feat-badge">Forecast Channel</span></div></td>
-            <td><span class="status-badge status-untested">Not Tested Yet</span></td>
-            <td><a class="item-link" href="https://github.com/Wii-Patches/Endless-Ocean-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
-          </tr>
-          <tr class="patch-row" data-feats="broken|gamecube|classic|sdhc" data-search="excite truck classic controller, gamecube controller and sdhc support.  gamecube classic sdhc not working yet">
-            <td><div class="game-cell"><img class="patch-icon" src="/img/excite-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Excite-Patch/releases/latest/" rel="noopener">Excite Truck</a></div></div></td>
-            <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span><span class="feat-badge">SDHC</span></div></td>
-            <td><span class="status-badge status-broken">Not Working Yet</span></td>
-            <td><a class="item-link" href="https://github.com/Wii-Patches/Excite-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
-          </tr>
-          <tr class="patch-row" data-feats="working|gamecube|classic" data-search="fluidity classic controller and gamecube controller support.  gamecube classic working">
+          <tr class="patch-row" data-feats="gamecube|classic" data-search="fluidity classic controller and gamecube controller support.  gamecube classic">
             <td><div class="game-cell"><img class="patch-icon" src="/img/fluidity-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Fluidity-Patch/releases/latest/" rel="noopener">Fluidity</a></div></div></td>
             <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span></div></td>
-            <td><span class="status-badge status-working">Working</span></td>
             <td><a class="item-link" href="https://github.com/Wii-Patches/Fluidity-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
           </tr>
-          <tr class="patch-row" data-feats="working|gamecube" data-search="kirby&#x27;s epic yarn gamecube controller support.  gamecube working">
+          <tr class="patch-row" data-feats="gamecube" data-search="kirby&#x27;s epic yarn gamecube controller support.  gamecube">
             <td><div class="game-cell"><img class="patch-icon" src="/img/epic-yarn-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Epic-Yarn-Patch/releases/latest/" rel="noopener">Kirby&#x27;s Epic Yarn</a></div></div></td>
             <td><div class="badge-list"><span class="feat-badge">GameCube</span></div></td>
-            <td><span class="status-badge status-working">Working</span></td>
             <td><a class="item-link" href="https://github.com/Wii-Patches/Epic-Yarn-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
           </tr>
-          <tr class="patch-row" data-feats="working|gamecube|classic" data-search="kirby&#x27;s return to dream land gamecube controller and classic controller support.  gamecube classic working">
+          <tr class="patch-row" data-feats="gamecube|classic" data-search="kirby&#x27;s return to dream land gamecube controller and classic controller support.  gamecube classic">
             <td><div class="game-cell"><img class="patch-icon" src="/img/kirby-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Kirby-Patch/releases/latest/" rel="noopener">Kirby&#x27;s Return to Dream Land</a></div></div></td>
             <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span></div></td>
-            <td><span class="status-badge status-working">Working</span></td>
             <td><a class="item-link" href="https://github.com/Wii-Patches/Kirby-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
           </tr>
-          <tr class="patch-row" data-feats="broken|gamecube|classic" data-search="mario power tennis classic controller and gamecube controller support.  gamecube classic not working yet">
-            <td><div class="game-cell"><img class="patch-icon" src="/img/mario-power-tennis-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Mario-Power-Tennis-Patch/releases/latest/" rel="noopener">Mario Power Tennis</a></div></div></td>
-            <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span></div></td>
-            <td><span class="status-badge status-broken">Not Working Yet</span></td>
-            <td><a class="item-link" href="https://github.com/Wii-Patches/Mario-Power-Tennis-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
-          </tr>
-          <tr class="patch-row" data-feats="broken|gamecube|classic" data-search="mario sports mix classic controller and gamecube controller support.  gamecube classic not working yet">
-            <td><div class="game-cell"><img class="patch-icon" src="/img/mario-sports-mix-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Mario-Sports-Mix-Patch/releases/latest/" rel="noopener">Mario Sports Mix</a></div></div></td>
-            <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span></div></td>
-            <td><span class="status-badge status-broken">Not Working Yet</span></td>
-            <td><a class="item-link" href="https://github.com/Wii-Patches/Mario-Sports-Mix-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
-          </tr>
-          <tr class="patch-row" data-feats="working|gamecube|classic" data-search="mario strikers charged gamecube and classic controller support.  gamecube classic working">
+          <tr class="patch-row" data-feats="gamecube|classic" data-search="mario strikers charged gamecube and classic controller support.  gamecube classic">
             <td><div class="game-cell"><img class="patch-icon" src="/img/strikers-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Strikers-Patch/releases/latest/" rel="noopener">Mario Strikers Charged</a></div></div></td>
             <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span></div></td>
-            <td><span class="status-badge status-working">Working</span></td>
             <td><a class="item-link" href="https://github.com/Wii-Patches/Strikers-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
           </tr>
-          <tr class="patch-row" data-feats="untested|gamecube|classic" data-search="mario super sluggers classic controller and gamecube controller support (work in progress).  gamecube classic not tested yet">
-            <td><div class="game-cell"><img class="patch-icon" src="/img/super-sluggers-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Super-Sluggers-Patch/releases/latest/" rel="noopener">Mario Super Sluggers</a></div></div></td>
-            <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span></div></td>
-            <td><span class="status-badge status-untested">Not Tested Yet</span></td>
-            <td><a class="item-link" href="https://github.com/Wii-Patches/Super-Sluggers-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
-          </tr>
-          <tr class="patch-row" data-feats="untested|gamecube|classic" data-search="meet the robinsons classic controller and gamecube controller support.  gamecube classic not tested yet">
-            <td><div class="game-cell"><img class="patch-icon" src="/img/robinsons-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Robinsons-Patch/releases/latest/" rel="noopener">Meet the Robinsons</a></div></div></td>
-            <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span></div></td>
-            <td><span class="status-badge status-untested">Not Tested Yet</span></td>
-            <td><a class="item-link" href="https://github.com/Wii-Patches/Robinsons-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
-          </tr>
-          <tr class="patch-row" data-feats="working|gamecube|classic" data-search="metroid prime trilogy gamecube controller and classic controller support for all wii releases of the series. covers all wii releases of the series gamecube classic working">
+          <tr class="patch-row" data-feats="gamecube|classic" data-search="metroid prime trilogy gamecube controller and classic controller support for all wii releases of the series. covers all wii releases of the series gamecube classic">
             <td><div class="game-cell"><img class="patch-icon" src="/img/metroid-prime-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Metroid-Prime-Patch/releases/latest/" rel="noopener">Metroid Prime Trilogy</a><span class="scope-note">Covers all Wii releases of the series</span></div></div></td>
             <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span></div></td>
-            <td><span class="status-badge status-working">Working</span></td>
             <td><a class="item-link" href="https://github.com/Wii-Patches/Metroid-Prime-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
           </tr>
-          <tr class="patch-row" data-feats="working|gamecube|classic" data-search="metroid: other m classic controller and gamecube controller support.  gamecube classic working">
+          <tr class="patch-row" data-feats="gamecube|classic" data-search="metroid: other m classic controller and gamecube controller support.  gamecube classic">
             <td><div class="game-cell"><img class="patch-icon" src="/img/metroid-other-m-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Metroid-Other-M-Patch/releases/latest/" rel="noopener">Metroid: Other M</a></div></div></td>
             <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span></div></td>
-            <td><span class="status-badge status-working">Working</span></td>
             <td><a class="item-link" href="https://github.com/Wii-Patches/Metroid-Other-M-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
           </tr>
-          <tr class="patch-row" data-feats="untested|gamecube|classic" data-search="okami classic controller and gamecube controller support.  gamecube classic not tested yet">
-            <td><div class="game-cell"><img class="patch-icon" src="/img/okami-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Okami-Patch/releases/latest/" rel="noopener">Okami</a></div></div></td>
-            <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span></div></td>
-            <td><span class="status-badge status-untested">Not Tested Yet</span></td>
-            <td><a class="item-link" href="https://github.com/Wii-Patches/Okami-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
-          </tr>
-          <tr class="patch-row" data-feats="working|translation" data-search="paul's great adventure chindouchuu chindochu paul no daibouken 珍道中!!ポールの大冒険 english translation patch for the wiiware platformer.  translation working">
+          <tr class="patch-row" data-feats="translation" data-search="paul's great adventure chindouchuu chindochu paul no daibouken 珍道中!!ポールの大冒険 english translation patch for the wiiware platformer.  translation">
             <td><div class="game-cell"><img class="patch-icon" src="/img/pauls-great-adventure-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Pauls-Great-Adventure-Patch/releases/latest/" rel="noopener">Paul's Great Adventure</a><span class="scope-note">Chindōchū!! Pōru no Daibōken (WiiWare)</span></div></div></td>
             <td><div class="badge-list"><span class="feat-badge">Translation</span></div></td>
-            <td><span class="status-badge status-working">Working</span></td>
             <td><a class="item-link" href="https://github.com/Wii-Patches/Pauls-Great-Adventure-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
           </tr>
-          <tr class="patch-row" data-feats="working|gamecube|classic" data-search="pikmin classic controller and gamecube controller support.  gamecube classic working">
+          <tr class="patch-row" data-feats="gamecube|classic" data-search="pikmin classic controller and gamecube controller support.  gamecube classic">
             <td><div class="game-cell"><img class="patch-icon" src="/img/pikmin-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Pikmin-Patch/releases/latest/" rel="noopener">Pikmin</a></div></div></td>
             <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span></div></td>
-            <td><span class="status-badge status-working">Working</span></td>
             <td><a class="item-link" href="https://github.com/Wii-Patches/Pikmin-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
           </tr>
-          <tr class="patch-row" data-feats="working|gamecube|classic" data-search="pikmin 2 classic controller and gamecube controller support.  gamecube classic working">
+          <tr class="patch-row" data-feats="gamecube|classic" data-search="pikmin 2 classic controller and gamecube controller support.  gamecube classic">
             <td><div class="game-cell"><img class="patch-icon" src="/img/pikmin-2-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Pikmin-2-Patch/releases/latest/" rel="noopener">Pikmin 2</a></div></div></td>
             <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span></div></td>
-            <td><span class="status-badge status-working">Working</span></td>
             <td><a class="item-link" href="https://github.com/Wii-Patches/Pikmin-2-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
           </tr>
-          <tr class="patch-row" data-feats="broken|gamecube|classic" data-search="punch-out!! classic controller and gamecube controller support.  gamecube classic not working yet">
-            <td><div class="game-cell"><img class="patch-icon" src="/img/punch-out-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Punch-Out-Patch/releases/latest/" rel="noopener">Punch-Out!!</a></div></div></td>
-            <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span></div></td>
-            <td><span class="status-badge status-broken">Not Working Yet</span></td>
-            <td><a class="item-link" href="https://github.com/Wii-Patches/Punch-Out-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
-          </tr>
-          <tr class="patch-row" data-feats="untested|gamecube|classic" data-search="ratatouille classic controller and gamecube controller support.  gamecube classic not tested yet">
-            <td><div class="game-cell"><img class="patch-icon" src="/img/ratatouille-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Ratatouille-Patch/releases/latest/" rel="noopener">Ratatouille</a></div></div></td>
-            <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span></div></td>
-            <td><span class="status-badge status-untested">Not Tested Yet</span></td>
-            <td><a class="item-link" href="https://github.com/Wii-Patches/Ratatouille-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
-          </tr>
-          <tr class="patch-row" data-feats="working|gamecube|classic" data-search="rhythm heaven fever classic controller and gamecube controller support.  gamecube classic working">
+          <tr class="patch-row" data-feats="gamecube|classic" data-search="rhythm heaven fever classic controller and gamecube controller support.  gamecube classic">
             <td><div class="game-cell"><img class="patch-icon" src="/img/rhf-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Rhythm-Heaven-Fever-Patch/releases/latest/" rel="noopener">Rhythm Heaven Fever</a></div></div></td>
             <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span></div></td>
-            <td><span class="status-badge status-working">Working</span></td>
             <td><a class="item-link" href="https://github.com/Wii-Patches/Rhythm-Heaven-Fever-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
           </tr>
-          <tr class="patch-row" data-feats="broken|gamecube|classic" data-search="samba de amigo classic controller and gamecube controller support.  gamecube classic not working yet">
-            <td><div class="game-cell"><img class="patch-icon" src="/img/samba-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Samba-Patch/releases/latest/" rel="noopener">Samba de Amigo</a></div></div></td>
-            <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span></div></td>
-            <td><span class="status-badge status-broken">Not Working Yet</span></td>
-            <td><a class="item-link" href="https://github.com/Wii-Patches/Samba-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
-          </tr>
-          <tr class="patch-row" data-feats="untested|gamecube" data-search="sonic &amp; sega all-stars racing gamecube controller support (work in progress).  gamecube not tested yet">
-            <td><div class="game-cell"><img class="patch-icon" src="/img/sega-all-stars-racing-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Sega-All-Stars-Racing-Patch/releases/latest/" rel="noopener">Sonic &amp; SEGA All-Stars Racing</a></div></div></td>
-            <td><div class="badge-list"><span class="feat-badge">GameCube</span></div></td>
-            <td><span class="status-badge status-untested">Not Tested Yet</span></td>
-            <td><a class="item-link" href="https://github.com/Wii-Patches/Sega-All-Stars-Racing-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
-          </tr>
-          <tr class="patch-row" data-feats="untested|gamecube|classic" data-search="sonic and the black knight gamecube controller and classic controller support.  gamecube classic not tested yet">
-            <td><div class="game-cell"><img class="patch-icon" src="/img/sonic-black-knight-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Black-Knight-Patch/releases/latest/" rel="noopener">Sonic and the Black Knight</a></div></div></td>
-            <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span></div></td>
-            <td><span class="status-badge status-untested">Not Tested Yet</span></td>
-            <td><a class="item-link" href="https://github.com/Wii-Patches/Black-Knight-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
-          </tr>
-          <tr class="patch-row" data-feats="working|gamecube|classic" data-search="sonic and the secret rings gamecube controller and classic controller support.  gamecube classic working">
+          <tr class="patch-row" data-feats="gamecube|classic" data-search="sonic and the secret rings gamecube controller and classic controller support.  gamecube classic">
             <td><div class="game-cell"><img class="patch-icon" src="/img/sonic-secret-rings-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Sonic-Secret-Rings-Patch/releases/latest/" rel="noopener">Sonic and the Secret Rings</a></div></div></td>
             <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span></div></td>
-            <td><span class="status-badge status-working">Working</span></td>
             <td><a class="item-link" href="https://github.com/Wii-Patches/Sonic-Secret-Rings-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
           </tr>
-          <tr class="patch-row" data-feats="working|classic" data-search="sonic riders: zero gravity classic controller support.  classic working">
+          <tr class="patch-row" data-feats="classic" data-search="sonic riders: zero gravity classic controller support.  classic">
             <td><div class="game-cell"><img class="patch-icon" src="/img/zero-gravity-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Zero-Gravity-Patch/releases/latest/" rel="noopener">Sonic Riders: Zero Gravity</a></div></div></td>
             <td><div class="badge-list"><span class="feat-badge">Classic</span></div></td>
-            <td><span class="status-badge status-working">Working</span></td>
             <td><a class="item-link" href="https://github.com/Wii-Patches/Zero-Gravity-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
           </tr>
-          <tr class="patch-row" data-feats="untested|translation" data-search="sorcery blade english translation patch for the wiiware rpg.  translation untested">
-            <td><div class="game-cell"><img class="patch-icon" src="/img/quatric.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Sorcery-Blade-Patch/releases/latest/" rel="noopener">Sorcery Blade</a><span class="scope-note">ソーサリーブレイド (WiiWare)</span></div></div></td>
-            <td><div class="badge-list"><span class="feat-badge">Translation</span></div></td>
-            <td><span class="status-badge status-untested">Not Tested Yet</span></td>
-            <td><a class="item-link" href="https://github.com/Wii-Patches/Sorcery-Blade-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
-          </tr>
-          <tr class="patch-row" data-feats="broken|controller" data-search="spongebob squarepants: creature from the krusty krab controller support patch.  controller not working yet">
-            <td><div class="game-cell"><img class="patch-icon" src="/img/krusty-krab-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Krusty-Krab-Patch/releases/latest/" rel="noopener">SpongeBob SquarePants: Creature from the Krusty Krab</a></div></div></td>
-            <td><div class="badge-list"><span class="feat-badge">Controller</span></div></td>
-            <td><span class="status-badge status-broken">Not Working Yet</span></td>
-            <td><a class="item-link" href="https://github.com/Wii-Patches/Krusty-Krab-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
-          </tr>
-          <tr class="patch-row" data-feats="working|gamecube|classic" data-search="super mario galaxy gamecube controller and classic controller support.  gamecube classic working">
+          <tr class="patch-row" data-feats="gamecube|classic" data-search="super mario galaxy gamecube controller and classic controller support.  gamecube classic">
             <td><div class="game-cell"><img class="patch-icon" src="/img/galaxy-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Galaxy-Patch/releases/latest/" rel="noopener">Super Mario Galaxy</a></div></div></td>
             <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span></div></td>
-            <td><span class="status-badge status-working">Working</span></td>
             <td><a class="item-link" href="https://github.com/Wii-Patches/Galaxy-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
           </tr>
-          <tr class="patch-row" data-feats="working|gamecube|classic" data-search="super mario galaxy 2 gamecube controller and classic controller support.  gamecube classic working">
+          <tr class="patch-row" data-feats="gamecube|classic" data-search="super mario galaxy 2 gamecube controller and classic controller support.  gamecube classic">
             <td><div class="game-cell"><img class="patch-icon" src="/img/galaxy-2-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Galaxy-2-Patch/releases/latest/" rel="noopener">Super Mario Galaxy 2</a></div></div></td>
             <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span></div></td>
-            <td><span class="status-badge status-working">Working</span></td>
             <td><a class="item-link" href="https://github.com/Wii-Patches/Galaxy-2-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
           </tr>
-          <tr class="patch-row" data-feats="working|gamecube|classic" data-search="super paper mario classic controller and gamecube controller support.  gamecube classic working">
+          <tr class="patch-row" data-feats="gamecube|classic" data-search="super paper mario classic controller and gamecube controller support.  gamecube classic">
             <td><div class="game-cell"><img class="patch-icon" src="/img/super-paper-mario-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Super-Paper-Mario-Patch/releases/latest/" rel="noopener">Super Paper Mario</a></div></div></td>
             <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span></div></td>
-            <td><span class="status-badge status-working">Working</span></td>
             <td><a class="item-link" href="https://github.com/Wii-Patches/Super-Paper-Mario-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
           </tr>
-          <tr class="patch-row" data-feats="working|gamecube|classic|bongos" data-search="taiko no tatsujin wii gamecube controller, dk bongo and classic controller support for all five games. covers all five wii games gamecube classic dk bongos working">
+          <tr class="patch-row" data-feats="gamecube|classic|bongos" data-search="taiko no tatsujin wii gamecube controller, dk bongo and classic controller support for all five games. covers all five wii games gamecube classic dk bongos">
             <td><div class="game-cell"><img class="patch-icon" src="/img/taiko-patcher.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Taiko-Patch/releases/latest/" rel="noopener">Taiko no Tatsujin Wii</a><span class="scope-note">Covers all five Wii games</span></div></div></td>
             <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span><span class="feat-badge">DK Bongos</span></div></td>
-            <td><span class="status-badge status-working">Working</span></td>
             <td><a class="item-link" href="https://github.com/Wii-Patches/Taiko-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
           </tr>
-          <tr class="patch-row" data-feats="working|gamecube" data-search="tetris party deluxe gamecube controller support.  gamecube working">
+          <tr class="patch-row" data-feats="gamecube" data-search="tetris party deluxe gamecube controller support.  gamecube">
             <td><div class="game-cell"><img class="patch-icon" src="/img/tetris-party-patcher.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Tetris-Party-Patch/releases/latest/" rel="noopener">Tetris Party Deluxe</a></div></div></td>
             <td><div class="badge-list"><span class="feat-badge">GameCube</span></div></td>
-            <td><span class="status-badge status-working">Working</span></td>
             <td><a class="item-link" href="https://github.com/Wii-Patches/Tetris-Party-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
           </tr>
-          <tr class="patch-row" data-feats="working|gamecube|classic" data-search="the legend of zelda: twilight princess classic controller and gamecube controller support.  gamecube classic working">
+          <tr class="patch-row" data-feats="gamecube|classic" data-search="the legend of zelda: twilight princess classic controller and gamecube controller support.  gamecube classic">
             <td><div class="game-cell"><img class="patch-icon" src="/img/tp-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/TP-Patch/releases/latest/" rel="noopener">The Legend of Zelda: Twilight Princess</a></div></div></td>
             <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span></div></td>
-            <td><span class="status-badge status-working">Working</span></td>
             <td><a class="item-link" href="https://github.com/Wii-Patches/TP-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
           </tr>
-          <tr class="patch-row" data-feats="working|gamecube|classic" data-search="wario land: shake it! classic controller and gamecube controller support.  gamecube classic working">
+          <tr class="patch-row" data-feats="gamecube|classic" data-search="wario land: shake it! classic controller and gamecube controller support.  gamecube classic">
             <td><div class="game-cell"><img class="patch-icon" src="/img/wario-land-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Wario-Land-Patch/releases/latest/" rel="noopener">Wario Land: Shake It!</a></div></div></td>
             <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span></div></td>
-            <td><span class="status-badge status-working">Working</span></td>
             <td><a class="item-link" href="https://github.com/Wii-Patches/Wario-Land-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
-          </tr>
-          <tr class="patch-row" data-feats="untested|gamecube|classic" data-search="wii music gamecube controller and classic controller support.  gamecube classic not tested yet">
-            <td><div class="game-cell"><img class="patch-icon" src="/img/wii-music-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Wii-Music-Patch/releases/latest/" rel="noopener">Wii Music</a></div></div></td>
-            <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span></div></td>
-            <td><span class="status-badge status-untested">Not Tested Yet</span></td>
-            <td><a class="item-link" href="https://github.com/Wii-Patches/Wii-Music-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
-          </tr>
-          <tr class="patch-row" data-feats="untested|gamecube|classic" data-search="wii party classic controller and gamecube controller support (work in progress).  gamecube classic not tested yet">
-            <td><div class="game-cell"><img class="patch-icon" src="/img/wii-party-patch.png" alt="" width="38" height="38" loading="lazy"><div><a class="game-title" href="https://github.com/Wii-Patches/Wii-Party-Patch/releases/latest/" rel="noopener">Wii Party</a></div></div></td>
-            <td><div class="badge-list"><span class="feat-badge">GameCube</span><span class="feat-badge">Classic</span></div></td>
-            <td><span class="status-badge status-untested">Not Tested Yet</span></td>
-            <td><a class="item-link" href="https://github.com/Wii-Patches/Wii-Party-Patch/releases/latest/" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></td>
           </tr>
         </tbody>
       </table>

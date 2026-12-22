@@ -854,31 +854,6 @@ h2::after {
   color: var(--ink);
   white-space: nowrap;
 }
-.status-badge {
-  display: inline-flex;
-  align-items: center;
-  font-size: .76rem;
-  font-weight: 700;
-  padding: .2rem .6rem;
-  border-radius: 999px;
-  border: 1px solid transparent;
-  white-space: nowrap;
-}
-.status-working {
-  color: var(--ok);
-  background: var(--ok-bg);
-  border-color: var(--ok-line);
-}
-.status-untested {
-  color: var(--warn);
-  background: var(--warn-bg);
-  border-color: var(--warn-line);
-}
-.status-broken {
-  color: var(--err);
-  background: var(--err-bg);
-  border-color: var(--err-line);
-}
 
 @media (max-width: 720px) {
   .patch-table thead { display: none; }
